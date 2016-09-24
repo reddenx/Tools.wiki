@@ -4,7 +4,7 @@ Configuration manager can be a pain to use in getting arbitrary values from a co
 ## Setup
 To use this utility, you must create an object that inherits from `SMT.Utilities.Configuration.ConfigurationBase`.  Then any field or property that has public or protected write (supports readonly fields) can be populated using the `SMT.Utilities.Configuration.AppSettingsAttribute` for appsettings and `SMT.Utilities.Configuration.ConnectionStrings` for connection strings (this only takes the ConnectionString value out of the connection strings).
 ## Error Messaging
-Any missing entries in the config or type mismatches will be thrown as `System.Configuration.ConfigurationErrorsException` detailing what configurations are missing or failed to convert.
+Any missing entries in the config or type mismatches will be thrown as `System.Configuration.ConfigurationErrorsException` detailing what configurations are missing or failed to convert.  Support for defaults are planned eventually.
 ## Examples
 **Example class:**
 
