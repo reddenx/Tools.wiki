@@ -2,4 +2,4 @@
 Current package documentation
 
 
-[SMT.Utilities.Configuration](Utilities-Configuration-Index)
+[SMT.Utilities.Configuration](Utilities-Configuration)
